@@ -1,0 +1,129 @@
+.leaderboard-page {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding-bottom: 3rem;
+}
+
+.leaderboard-content {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.leaderboard-content h1 {
+  color: #667eea;
+  margin-bottom: 0.5rem;
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.leaderboard-table {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+table td {
+  padding: 1.2rem 1rem;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+table tbody tr.top-3 {
+  background: #fffbf0;
+}
+
+table tbody tr.top-3:hover {
+  background: #fff5e6;
+}
+
+.rank {
+  font-size: 1.3rem;
+  font-weight: bold;
+  width: 60px;
+}
+
+.email {
+  font-weight: 500;
+  color: #667eea;
+}
+
+.referrals {
+  font-size: 1.1rem;
+  color: #764ba2;
+}
+
+.action {
+  width: 100px;
+}
+
+.btn-small {
+  padding: 0.6rem 1rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.9rem;
+}
+
+.btn-small:hover {
+  background: #764ba2;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .leaderboard-content {
+    padding: 1rem;
+  }
+
+  .leaderboard-content h1 {
+    font-size: 1.8rem;
+  }
+
+  table th,
+  table td {
+    padding: 0.8rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .email {
+    max-width: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .btn-small {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}
